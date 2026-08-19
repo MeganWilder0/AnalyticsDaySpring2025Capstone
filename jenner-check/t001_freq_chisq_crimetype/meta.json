@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_chisq_crimetype",
+  "source_file": "MeganWilderSpring2025Capstone.sas",
+  "source_blob_sha": "349c8461e7862f3fbd3e1296fceb023a2c0cb7d9",
+  "source_commit": "e5180badfea6250ebfee0f6c855191250b33cc2e",
+  "notes": "Adapted from the PROJECT PART 1 chi-square section (~lines 1460-1499). The original merges private NCVS extracts capstone.ds4/ds5 into capstone.merged via an external libname not present in this repo; this bundle supplies a small merged dataset directly via DATALINES with the same reported/V4529 shape, then runs the identical recode + PROC FREQ crimetype*reported / chisq relrisk expected cellchi2 or statement unmodified."
+}

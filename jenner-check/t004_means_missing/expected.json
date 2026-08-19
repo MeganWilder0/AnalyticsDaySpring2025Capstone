@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-19T07:15:00Z",
+  "_captured_run_id": "r_9ab6655c923f4fe49f9b08ca12b3f6d4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote merged2 (10 rows, 83 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

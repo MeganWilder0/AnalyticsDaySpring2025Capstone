@@ -1,0 +1,50 @@
+                                                  The MEANS Procedure
+
+ Variable              N   N Miss
+ --------------------------------
+ idper                10        0
+ V3014                10        0
+ cit_stat              0       10
+ transgender           9        1
+ active_duty          10        0
+ occur_mult           10        0
+ off_right_loc         9        1
+ pub_loc               9        1
+ hit_att               9        1
+ try_hit_att           9        1
+ threat_hit_att        9        1
+ injured               9        1
+ med_care              9        1
+ insured               9        1
+ work_prob             9        1
+ famfriend_prob        9        1
+ anxious               9        1
+ angry                 9        1
+ depressed             9        1
+ vuln                  9        1
+ violated              9        1
+ mistrust              9        1
+ unsafe                9        1
+ seek_help             9        1
+ sleep_troub           9        1
+ eat_troub             9        1
+ upset_stom            9        1
+ fatigue               9        1
+ highbp                9        1
+ tension               9        1
+ phys_prob_oth         9        1
+ phys_seek_help        9        1
+ prot_action           9        1
+ action_worse          9        1
+ other_pres            9        1
+ other_worse           9        1
+ other_harm            7        3
+ ident_info            8        2
+ mult_off              8        2
+ off_knew_loc          9        1
+ off_fam              10        0
+ off_rel              10        0
+ employed              9        1
+ lose_work_time        9        1
+ --------------------------------
+

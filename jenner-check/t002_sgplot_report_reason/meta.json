@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sgplot_report_reason",
+  "source_file": "MeganWilderSpring2025Capstone.sas",
+  "source_blob_sha": "349c8461e7862f3fbd3e1296fceb023a2c0cb7d9",
+  "source_commit": "e5180badfea6250ebfee0f6c855191250b33cc2e",
+  "notes": "Adapted from the PROJECT PART 1 report-reason bar chart section (~lines 1474-1591). Original data (capstone.merged/mergedreport2) is built from private NCVS extracts via an external libname; this bundle supplies a small dataset via DATALINES with the same V4529/V4437 shape, then runs the identical crimetype recode, report_reason recode, and PROC SGPLOT vbar/group/styleattrs statement unmodified."
+}
