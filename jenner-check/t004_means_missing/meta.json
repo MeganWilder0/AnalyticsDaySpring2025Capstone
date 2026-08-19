@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_means_missing",
+  "source_file": "MeganWilderSpring2025Capstone.sas",
+  "source_blob_sha": "349c8461e7862f3fbd3e1296fceb023a2c0cb7d9",
+  "source_commit": "e5180badfea6250ebfee0f6c855191250b33cc2e",
+  "notes": "Adapted from the PROJECT PART 2 missing-data diagnostics section (~lines 1804-2249). Original data (capstone.merged2) is a subset of the private NCVS extract; this bundle supplies a small dataset via DATALINES with the same raw item-code shape (mixed valid/sentinel-missing values), then runs the identical chain of ~35 binary recodes and the PROC MEANS N NMISS statement unmodified."
+}

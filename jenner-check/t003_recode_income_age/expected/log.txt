@@ -1,0 +1,32 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA merged2
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote merged2 (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 20 rows from merged2.
+NOTE: Wrote merged2 (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=merged2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: DATA merged2
+
+
+NOTE: Read 20 rows from merged2.
+NOTE: Wrote merged2 (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=merged2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg

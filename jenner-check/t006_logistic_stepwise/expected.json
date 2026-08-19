@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T07:35:00Z",
+  "_captured_run_id": "r_c22b6bc506b54c9a8b4641dfc87b3d9b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote merged2imp (30 rows, 13 columns).",
+    "NOTE: PROC LOGISTIC data=merged2imp",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "Invalid data for"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

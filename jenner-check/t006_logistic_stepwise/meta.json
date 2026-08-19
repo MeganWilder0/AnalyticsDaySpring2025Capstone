@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_logistic_stepwise",
+  "source_file": "MeganWilderSpring2025Capstone.sas",
+  "source_blob_sha": "349c8461e7862f3fbd3e1296fceb023a2c0cb7d9",
+  "source_commit": "e5180badfea6250ebfee0f6c855191250b33cc2e",
+  "notes": "Adapted from the PROJECT PART 2 stepwise logistic regression (~lines 2343-2348) and the age_binned recode (~lines 1735-1745). Original data (capstone.merged2imp) is a random-imputed version of the private NCVS extract with ~34 predictors; this bundle supplies a small dataset via DATALINES with a representative predictor subset, derives age_binned with the source's own if/then bins, then runs the identical PROC LOGISTIC CLASS (.../param=ref) + MODEL (.../selection=stepwise slentry=0.25 slstay=0.1) statement structure and options unmodified, with a shortened predictor list to fit a 30-row sample."
+}

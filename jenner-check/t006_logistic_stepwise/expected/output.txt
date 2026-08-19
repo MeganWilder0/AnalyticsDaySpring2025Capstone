@@ -1,0 +1,89 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.MERGED2IMP 
+Response Variable          reported2       
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile             
+  Probability modeled is reported2='0'   
+
+Ordered Value  reported2  Total Frequency
+-------------  ---------  ---------------
+            1  0                       16
+            2  1                       14
+
+             Class Level Information              
+
+                            Design Variables
+Class       Value                                 
+----------  --------  --------  --------  --------
+age_binned  .                1         0         0
+            12-24            0         1         0
+            25-39            0         0         1
+            40-61            0         0         0
+sex         Female           1                    
+            Male             0                    
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          13.838
+-2 Log L      5.838
+SC           19.442
+
+                  Analysis of Maximum Likelihood Estimates                  
+
+Parameter          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------  --------  --------  --------------  ---------------  ----------
+Intercept           1    8.4913          3.2186           6.9601      0.0083
+active_duty         1   -6.2552          2.4826           6.3485      0.0117
+hit_att             1   -4.5568          1.8681           5.9500      0.0147
+anxious             1   -4.1162          2.0312           4.1069      0.0427
+
+                 Odds Ratio Estimates                  
+
+                             95% Wald Confidence Limits
+Effect       Point Estimate                            
+-----------  --------------  ------------  ------------
+active_duty           0.002        <0.001         0.249
+hit_att               0.010        <0.001         0.408
+anxious               0.016        <0.001         0.874
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      99.6  Somers' D     0.996
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.4  Tau-a         0.513
+Pairs                    224  c             0.998
+
+       Summary of Stepwise Selection       
+
+    Step  Effect    Variable     Pr > ChiSq
+--------  --------  -----------  ----------
+       1  Entered   active_duty      0.0041
+       2  Entered   hit_att          0.9999
+       3  Entered   anxious               .
+
+Variables Selected
+
+Variable   
+-----------
+active_duty
+hit_att    
+anxious    
+

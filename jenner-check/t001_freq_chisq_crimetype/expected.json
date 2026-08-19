@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T07:05:00Z",
+  "_captured_run_id": "r_95f6b504dcf7453ab6131caa389d8824",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote merged (20 rows, 3 columns).",
+    "NOTE: Wrote merged (20 rows, 5 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

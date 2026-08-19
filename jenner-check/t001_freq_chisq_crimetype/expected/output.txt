@@ -1,0 +1,70 @@
+                                                   The FREQ Procedure
+
+Table of crimetype by reported
+
+Frequency
+Percent
+Expected
+Cell Chi-Square
+Row Pct
+Col Pct
+
+crimetype |  Not Repo |  Reported |      Total
+----------+-----------+-----------+-----------
+Persons   |         5 |         4 |          9
+          |     26.32 |     21.05 |      47.37
+          |      3.79 |      5.21 |           
+          |    0.3867 |    0.2812 | Cell Chi
+          |     55.56 |     44.44 |     100.00
+          |     62.50 |     36.36 |      47.37
+----------+-----------+-----------+-----------
+Property  |         3 |         7 |         10
+          |     15.79 |     36.84 |      52.63
+          |      4.21 |      5.79 |           
+          |    0.3480 |    0.2531 | Cell Chi
+          |     30.00 |     70.00 |     100.00
+          |     37.50 |     63.64 |      52.63
+----------+-----------+-----------+-----------
+Total     |         8 |        11 |         19
+
+Statistics for Table of crimetype by reported
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 1.2691       0.2599
+Likelihood Ratio Chi-Square               1 1.2813       0.2577
+Continuity Adj. Chi-Square                1 0.4372       0.5085
+Mantel-Haenszel Chi-Square                1 1.2023       0.2729
+
+Phi Coefficient                      0.2584
+Contingency Coefficient              0.2502
+Cramer's V                           0.2584
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            5
+Left-sided Pr <= F                             0.9451
+Right-sided Pr >= F                            0.2549
+
+Table Probability (P)                          0.2000
+Two-sided Pr <= P                              0.3698
+
+
+Relative Risk Estimates
+
+Type                                          Value    95% Lower    95% Upper
+----------------------------------------------------------------------------
+Case-Control (Odds Ratio)                    2.9167       0.4423      19.2341
+Cohort (Col1 Risk)                           1.8519       0.6087       5.6336
+Cohort (Col2 Risk)                           0.6349       0.2753       1.4642
+
+
+Sensitivity and Specificity
+
+Sensitivity                          0.6250
+Specificity                          0.6364
+Positive Predictive Value            0.5556
+Negative Predictive Value            0.7000
+

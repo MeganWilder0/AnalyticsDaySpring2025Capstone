@@ -1,0 +1,348 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA merged2
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote merged2 (10 rows, 41 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 42 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 43 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 44 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 45 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 46 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 47 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 48 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 49 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 50 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 51 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 52 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 53 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 54 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 55 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 56 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 57 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 58 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 59 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 60 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 61 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 62 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 63 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 64 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 65 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 66 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 67 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 68 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 69 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 70 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 71 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 72 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 73 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 74 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 75 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 76 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 77 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 78 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 79 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 80 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 81 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 82 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA merged2
+
+
+NOTE: Read 10 rows from merged2.
+NOTE: Wrote merged2 (10 rows, 83 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T07:08:00Z",
+  "_captured_run_id": "r_016202cb830b473c9a258cca7150d669",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mergedreport2 (20 rows, 6 columns).",
+    "NOTE: PROC SGPLOT data=mergedreport2",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

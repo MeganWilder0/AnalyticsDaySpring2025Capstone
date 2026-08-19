@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_recode_income_age",
+  "source_file": "MeganWilderSpring2025Capstone.sas",
+  "source_blob_sha": "349c8461e7862f3fbd3e1296fceb023a2c0cb7d9",
+  "source_commit": "e5180badfea6250ebfee0f6c855191250b33cc2e",
+  "notes": "Adapted from the PROJECT PART 2 income/age binning section (~lines 1720-1745). Original data (capstone.merged2) is a subset of the private NCVS extract; this bundle supplies a small dataset via DATALINES with the same SC214A/V3014 shape, then runs the identical income and age_binned recode logic plus PROC SGPLOT vbar statements unmodified."
+}
